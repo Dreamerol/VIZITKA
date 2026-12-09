@@ -359,7 +359,7 @@ width="320" height="220">
 
 <h1>
 ⚛️  <a
-  href="https://github.com/Dreamerol/AI-STUDIO"
+  href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/"
   title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗔𝗜 𝗦𝗧𝗨𝗗𝗜𝗢 - 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</h1>
 
 </div>
@@ -380,7 +380,7 @@ width="320" height="220">
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/MULTI-CAMERA-SYSTEM">
+<a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER/">
   <img 
     src="https://github.com/Dreamerol/Dreamerol/raw/refs/heads/main/MIHAELA%20KOSEVA%20-%20MULTI%20CAMERA-333.jpg"
     width="100%"
