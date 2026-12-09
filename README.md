@@ -198,7 +198,8 @@ Applied AI / Machine Learning Engineer with industry experience in <b>Computer V
 
 
 <h2>
-Strong software engineering background with experience in Java, Clojure, Python, REST APIs, distributed systems, and production software development. Skilled in algorithms, backend systems, neural networks & data processing. Designed and implemented AI workflows, data pipelines, feature engineering solutions, and production-ready components. Applied machine learning algorithms, data analytics, and automation techniques for systems.<br><br>
+<h2>
+Strong software engineering background in <b>Java</b>, <b>Clojure</b>, <b>Python</b>, <b>REST APIs</b>, distributed systems, and backend architecture. Experienced in algorithm development, neural networks, and data processing, with hands-on work in designing <b>AI workflows</b>, <b>data pipelines</b>, <b>feature engineering</b>, and production-ready software components. Applied machine learning algorithms, data analytics, and automation to build scalable, maintainable systems.<br><br>
 
 Integrated AI capabilities into software platforms through ML model development, evaluation, and engineering practices. Built backend services, REST API integrations, and solutions for distributed systems.
 </h2>
