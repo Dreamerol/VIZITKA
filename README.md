@@ -161,8 +161,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 <div align="center">
 
-# <a href="https://github.com/Dreamerol/AI-STUDIO">𝗔𝗜 & 𝗦𝗪𝗘 ENGINEER ∫ COMPUTER VISION • DEEP LEARNING</a>  
-
 
 # <a href="https://github.com/Dreamerol/AI-STUDIO">𝗔𝗜 & 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥 ∫ 𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 • 𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚</a>
 
