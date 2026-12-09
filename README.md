@@ -393,8 +393,148 @@ width="320" height="220">
 
 
 
-
 <br><br><br><br>
+
+
+
+
+
+
+
+
+
+
+<!-- GITSCORE GLOBAL RECOGNITION -->
+
+
+
+<h1 align="center">
+ 🌍    <a 
+     title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">
+      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧</a>  
+</h1>
+
+
+
+
+
+<h1 align="center">
+      🏆  <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">𝗥𝗘𝗔𝗖𝗛𝗘𝗗 𝗚𝗟𝗢𝗕𝗔𝗟 𝗥𝗔𝗡𝗞 #𝟮 · GitScore Leaderboard</a>
+</h1>
+
+
+
+
+
+</div>
+
+
+
+
+
+<br> <br>
+
+
+
+
+
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/486c1ea6f94163f04f5c2ae5456c34bcc0fd2cf2/Dreamerol-Leaderboard-08-Dec-2026.png"
+    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    width="90%"
+  >
+  
+
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/730295ebf0631d0f509b98b661f8d63c7bf15cfc/Dreamerol-08-Dec-2026.png"
+    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    width="90%"
+  >
+
+
+
+
+
+<br>
+<br>
+<br>
+
+
+
+
+
+
+<h1 align="center">
+ 👉     <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
+     title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">𝗩𝗜𝗘𝗪 𝗟𝗜𝗩𝗘 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗣𝗥𝗢𝗙𝗜𝗟𝗘</a>
+</h1>
+
+
+
+
+  
+
+  
+<br>
+
+
+
+
+
+<h1 align="center">
+ ⭐     <a title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</a>
+</h1>
+
+
+
+
+
+
+
+
+
+
+<h2 align="center">
+        <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</a>
+</h2>
+
+
+
+
+
+
+
+<!-- END GITSCORE GLOBAL RECOGNITION -->
+
+
+
+
+
+
+<br><br>
+
+
+
+
 
 
 
