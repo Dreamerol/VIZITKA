@@ -178,15 +178,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-
-
-
-
-
-
 <div align="center">
 
 
@@ -195,24 +186,15 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
   
 Applied AI / Machine Learning Engineer with industry experience in <b>Computer Vision and Deep Learning</b>. Experienced in developing, training, evaluating, and optimizing models using <b>PyTorch</b>, CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across multiple datasets and embedded AI platforms. Strong foundation in <b>Python</b>, <b>Machine Learning</b>, <b>Data Science</b>, and AI engineering, combining mathematical knowledge, algorithm development, and software engineering to build scalable, production-oriented systems.<br><br>
 
-
 Strong software engineering background in <b>Java</b>, <b>Clojure</b>, <b>Python</b>, <b>REST APIs</b>, distributed systems, and backend architecture. Experienced in algorithm development, neural networks, and data processing, with hands-on work in designing <b>AI workflows</b>, <b>data pipelines</b>, <b>feature engineering</b>, and production-ready software components. Applied machine learning algorithms, data analytics, and automation to build scalable, maintainable systems.<br><br>
-
 
 Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable, production-oriented AI systems.
 </h2>
-
 
 </div>
 
 
 
-
-Applied AI / Machine Learning Engineer with industry experience in **Computer Vision and Deep Learning at MM Solutions**, working with PyTorch, CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation. Experienced in model training, evaluation, benchmarking, and optimization across multiple datasets and embedded AI platforms.
-
-Strong software engineering background from **ZigiWave**, with experience in **Java, Clojure, Python, REST APIs, distributed systems, and production software development**. Skilled in algorithm development, neural networks, data processing, and building scalable, maintainable software systems.
-
-Focused on **Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering**, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable, production-oriented AI systems.
 
 
 
