@@ -16,6 +16,7 @@
 
 
 
+
 <br>
 
 <br>
@@ -143,10 +144,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
-<br>
 
 <br>
 
@@ -418,10 +415,13 @@ width="320" height="220">
 
 
 
+
 <h1 align="center">
       🏆  <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">𝗥𝗘𝗔𝗖𝗛𝗘𝗗 𝗚𝗟𝗢𝗕𝗔𝗟 𝗥𝗔𝗡𝗞 #𝟮 · GitScore Leaderboard</a>
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">𝗥𝗔𝗡𝗞𝗘𝗗 #𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 · GitScore Leaderboard</a>
 </h1>
+
+
 
 
 
