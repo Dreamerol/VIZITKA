@@ -158,56 +158,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-&#x20;\<div align="center">
-
-# 🟢 \<a href="[https://github.com/Dreamerol/AI-STUDIO](https://github.com/Dreamerol/AI-STUDIO)">𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜 • 𝗖𝗢𝗠𝗣𝗨𝗧𝗘𝗥 𝗩𝗜𝗦𝗜𝗢𝗡 • 𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚\</a>
-
-# \<a href="[https://www.uni-sofia.bg](https://www.uni-sofia.bg)" target="\_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”\</a>
-
-# ∫ Intelligence → Algorithms → Systems
-
-\</div>
-
-\<br>
-
-\<div align="center">
-
-\<h2>
-\<b>Mihaela Koseva (Михаела Косева)\</b>\<br>
-Sofia University • Faculty of Mathematics and Informatics • SMG\<br>\<br>
-
-Applied AI / Machine Learning Engineer with industry experience in Computer Vision and Deep Learning at \<b>MM Solutions\</b>, combining mathematical foundations, neural network development, and software engineering to build intelligent, data-driven systems.
-
-\</h2>
-
-\<h2> Experienced in developing, training, evaluating, and optimizing deep learning models using \<b>Python and PyTorch\</b>, including CNNs, RNNs, U-Net architectures, and Vision Transformers. Hands-on work with computer vision pipelines, optical flow, depth estimation, object detection, image processing, and 3D vision. \<br>\<br>
-
-Developed Python-based automation and evaluation tools for AI workflows, model-weight analysis, embedded-device testing, and performance validation. Worked with model configuration optimization, weight averaging, image-quality analysis, and statistical evaluation across datasets and embedded AI platforms.
-\<br>\<br>
-
-Strong software engineering background in \<b>Java, Clojure, REST APIs, distributed systems, and backend architecture\</b>, complemented by experience implementing machine learning algorithms, neural networks from scratch, numerical simulations, and data-processing systems.
-\<br>\<br>
-
-Focused on \<b>Applied AI, Computer Vision, Deep Learning, AI Systems Engineering, and the intersection of mathematical modeling and production-oriented software development.\</b>
-
-\</h2>
-
-\</div>
-
-\<br>\<br>\<br>
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 <div align="center">
 
