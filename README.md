@@ -215,7 +215,7 @@ Focused on \<b>Applied AI, Computer Vision, Deep Learning, AI Systems Engineerin
 
 # <a href="https://www.uni-sofia.bg" target="_blank">FMI, Sofia University “St. Kliment Ohridski”</a>
 
-# ∫ Data → Systems
+
 
 </div>
 
