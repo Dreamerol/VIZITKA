@@ -394,6 +394,55 @@ width="320" height="220">
 
 
 
+<div align="center">
+
+<h1>
+⚛️  <a
+  href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS"
+  title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia">𝗗𝗘𝗘𝗣 𝗟𝗘𝗔𝗥𝗡𝗜𝗡𝗚 & 𝗗𝗔𝗧𝗔 𝗥𝗘𝗧𝗥𝗜𝗘𝗩𝗔𝗟</h1>
+
+</div>
+
+
+
+
+
+
+<br>
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/AI-DATA-RETRIEVAL-ALGORITHMS">
+  <img 
+    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-AI%20DATA%20RETRIEVAL.jpg"
+    width="100%"
+    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
+  />
+</a>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br><br>
+
+
+
+
+
+
 
 
 
@@ -422,10 +471,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </p>
 
 </div>
-
-
-
-
 
 
 
@@ -475,6 +520,127 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+
+
+
+
+
+<br><br><br>
+
+
+
+
+
+
+
+
+
+
+
+<h2 align="center">⭐ Explore repos & star what you find interesting</h2>
+
+
+
+
+
+
+
+
+<div align="center">
+
+<p style="font-size:10px; line-height:1.6; letter-spacing:0.2px;">
+
+
+
+Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМГ) • Sofia • AI Engineer • Software Engineer • Applied Machine Learning • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • LLMs • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol
+</p>
+
+<p style="font-size:10px; opacity:0.7;">
+© 2026 Mihaela Koseva (Михаела Косева) • Софийски университет • Original portfolio design.
+</p>
+
+<p style="font-size:10px; opacity:0.7;">
+🔗 Explore on GitHub:
+<a href="https://github.com/Dreamerol">Mihaela Koseva (Михаела Косева) • Software Engineer • AI • ML • Dreamerol</a>
+</p>
+
+</div>
+
+
+
+
+
+
+<br><br><br>
+
+
+
+
+
+
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/ALLSTATS">
+  <img 
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/9ef5e20a8e6771f298ca8f3f27d54fd913e4dfc2/PORTFOLIO_Mihaela%20Koseva.jpg"
+    width="100%"
+    loading="lazy"
+    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia" />
+ 
+</a>
+
+</div>
+
+
+
+
+
+
+
+
+<br><br><br>
+
+
+
+
+
+
+
+
+<h1 align="center">
+  🌙 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC/"
+     title="GitHub Fork Synchronization Center — DREAMEROL SYNC">
+    <b>𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟 𝗦𝗬𝗡𝗖</b>
+  </a>
+</h1>
+
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+<div align="center">
+
+<a href="https://github.com/Dreamerol/DREAMEROL-SYNC/">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/PORTFOLIO/6d45e7b97a5c3d6998972fa5f414f7191059ee83/Mihaela%20Koseva-Dreamerol%20Sync-AI.jpg"
+    width="100%"
+    alt="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Software Engineer, Backend Engineer, REST APIs, Python, C++, Java, SQL, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Sofia "
+  />
+</a>
+
+</div>
 
 
 
