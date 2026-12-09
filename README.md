@@ -192,7 +192,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
   
 <h2>
 <b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ)<br>
-Developed AI-powered software solutions and data-centric systems.<br>
+Applied AI / Machine Learning Engineer with industry experience in **Computer Vision and Deep Learning at MM Solutions**, working with PyTorch, CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation. Experienced in model training, evaluation, benchmarking, and optimization across multiple datasets and embedded AI platforms. Developed AI-powered software solutions and data-centric systems.<br>
 Worked with <b>Python</b>, <b>Data Science</b>, <b>Machine Learning</b>, and AI technologies to build intelligent, scalable applications.
 </h2>
 
@@ -210,7 +210,11 @@ Integrated AI capabilities into software platforms through ML model development,
 
 
 
+Applied AI / Machine Learning Engineer with industry experience in **Computer Vision and Deep Learning at MM Solutions**, working with PyTorch, CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation. Experienced in model training, evaluation, benchmarking, and optimization across multiple datasets and embedded AI platforms.
 
+Strong software engineering background from **ZigiWave**, with experience in **Java, Clojure, Python, REST APIs, distributed systems, and production software development**. Skilled in algorithm development, neural networks, data processing, and building scalable, maintainable software systems.
+
+Focused on **Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering**, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable, production-oriented AI systems.
 
 
 
