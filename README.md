@@ -598,14 +598,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br>
-
-
-
-
-
-
-
 <div align="center">
 
 <a href="https://github.com/Dreamerol/DREAMEROL-SYNC/">
