@@ -182,6 +182,35 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+
+
+<div align="center">
+
+
+
+<strong>AI / Machine Learning Engineer</strong> | BSc Software Engineering, Sofia University (FMI) · <strong>GitScore GitHub Global Leaderboard — Ranked #2 globally on 08.Dec.2026 (S+, 930/1000)</strong> · <strong>Paysafe Academic Scholarship — Award Recipient (2026)</strong> · <strong>FMI National Mathematics Competition — Laureate: Exam-free admission to FMI (2024)</strong><br><br>
+
+<strong>Applied AI / ML Engineer</strong> with <strong>industry experience</strong> delivering production <strong>Computer Vision &amp; Deep Learning</strong> systems. Work includes designing, training, evaluating, and optimizing <strong>PyTorch</strong> models (CNNs, RNNs, object detection, optical flow, image denoising, depth/3D estimation) on real datasets under deployment and resource constraints, with a focus on robustness and measurable performance.<br><br>
+
+<strong>Industry delivery (anonymized), end-to-end:</strong> data pipelines, preprocessing and feature engineering, experiment tracking habits, model optimization, and integration into production services through <strong>Python</strong>, <strong>Java</strong>, <strong>Clojure</strong>, <strong>REST APIs</strong>, distributed/event-driven workflows, and backend architecture—prioritizing scalability, maintainability, and clear engineering ownership.<br><br>
+<strong>Production delivery, end-to-end:</strong> data pipelines, preprocessing and feature engineering, experiment tracking habits, model optimization, and integration into production services through <strong>Python</strong>, <strong>Java</strong>, <strong>Clojure</strong>, <strong>REST APIs</strong>, distributed/event-driven workflows, and backend architecture—prioritizing scalability, maintainability, and clear engineering ownership.<br><br>
+
+<strong>Core stack:</strong> PyTorch, TensorFlow/Keras, OpenCV, NumPy/SciPy, scikit-learn, Pandas; Python, Java, Clojure, SQL; Docker, Git, Linux, CI/testing, multithreading. <strong>Focus areas:</strong> Computer Vision, Deep Learning, applied ML, AI workflows &amp; data pipelines, <strong>LLMs/RAG</strong>, and <strong>AI systems engineering</strong> for reliable, production-oriented solutions.
+</h2>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
 <div align="center">
 
 
