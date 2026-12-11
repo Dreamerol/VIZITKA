@@ -182,6 +182,37 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+
+
+
+<div align="center">
+
+
+<h2>
+
+**AI / Machine Learning Engineer** · **GitScore GitHub Global Leaderboard — #2 Worldwide (S+, 930/1000)** · **Paysafe Academic Scholarship Recipient (2026)** · **FMI Mathematics Competition Laureate — Exam-free Admission (2024)**<br><br>
+
+Applied AI Engineer with industry experience in **Computer Vision and Deep Learning**, specializing in developing, training, evaluating, and optimizing neural network architectures using **PyTorch**. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
+
+Strong software engineering background in **Python, Java, Clojure, REST APIs, distributed systems, and backend development**. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving **AI workflows, data pipelines, feature engineering, and production-oriented software components**. Focused on building efficient, scalable, and maintainable systems through sound engineering principles.<br><br>
+
+Exploring the intersection of **Applied AI, Computer Vision, AI Systems Engineering, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG)**, combining mathematical rigor, computational thinking, and software engineering to turn complex technical challenges into intelligent, reliable solutions.
+
+
+</h2>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
 <div align="center">
 
 
