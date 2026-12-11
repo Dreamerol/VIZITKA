@@ -196,39 +196,12 @@ Applied AI Engineer with industry experience in **Computer Vision and Deep Learn
 
 Strong software engineering background in **Python, Java, Clojure, REST APIs, distributed systems, and backend development**. Experienced in algorithm design, functional programming, data processing, and automation, with practical work involving **AI workflows, data pipelines, feature engineering, and production-oriented software components**. Focused on building scalable, and maintainable systems through sound engineering principles.<br><br>
 
-Exploring the intersection of **Applied AI, Computer Vision, AI Systems Engineering, Large Language Models (LLMs), and Retrieval-Augmented Generation (RAG)**, combining mathematical rigor, computational thinking, and software engineering to turn complex technical challenges into intelligent, reliable solutions.
-
-
-</h2>
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-
-<h2>
-<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ)<br><br>
-
-AI / Machine Learning Engineer</strong> · <strong>GitScore GitHub Global Leaderboard — Ranked #2 globally on 08.Dec.2026 (S+, 930/1000)</strong> · <strong>Paysafe Academic Scholarship — Award Recipient (2026)</strong> · <strong>FMI National Mathematics Competition — Laureate: Exam-free admission to FMI (2024)<br><br>
-  
-Applied AI / Machine Learning Engineer with industry experience in <b>Computer Vision and Deep Learning</b>. Experienced in developing, training, evaluating, and optimizing models using <b>PyTorch</b>, CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across multiple datasets and embedded AI platforms. Strong foundation in <b>Python</b>, <b>Machine Learning</b>, <b>Data Science</b>, and AI engineering, combining mathematical knowledge, algorithm development, and software engineering to build scalable, production-oriented systems.<br><br>
-
-Strong software engineering background in <b>Java</b>, <b>Clojure</b>, <b>Python</b>, <b>REST APIs</b>, distributed systems, and backend architecture. Experienced in algorithm development, data processing, and machine learning with hands-on work in designing <b>AI workflows</b>, <b>data pipelines</b>, <b>feature engineering</b>, and production-ready software components. Applied functional programming, algorithmic problem-solving, data processing, and automation to develop efficient, scalable, and maintainable software systems.<br><br>
-
 Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Systems Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable, production-oriented AI systems.
 </h2>
 
 </div>
+
+
 
 
 
