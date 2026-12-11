@@ -181,7 +181,9 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+<b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ)<br><br>
 
+<b>AI / Machine Learning Engineer</b> · <b>GitScore GitHub Global Leaderboard — #2 Worldwide (S+, 930/1000)</b> · <b>Paysafe Academic Scholarship Recipient (2026)</b> · <b>FMI Mathematics Competition Laureate — Exam-free Admission (2024)</b><br><br>
 
 
 
