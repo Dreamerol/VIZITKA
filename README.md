@@ -188,7 +188,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<strong>AI / Machine Learning Engineer</strong> | BSc Software Engineering, Sofia University (FMI) · <strong>GitScore GitHub Global Leaderboard — Ranked #2 globally on 08.Dec.2026 (S+, 930/1000)</strong> · <strong>Paysafe Academic Scholarship — Award Recipient (2026)</strong> · <strong>FMI National Mathematics Competition — Laureate: Exam-free admission to FMI (2024)</strong><br><br>
+<strong>AI / Machine Learning Engineer</strong> | BSc Software Engineering, Sofia University (FMI)</strong> · <strong>GitScore GitHub Global Leaderboard — Ranked #2 globally on 08.Dec.2026 (S+, 930/1000)</strong> · <strong>Paysafe Academic Scholarship — Award Recipient (2026)</strong> · <strong>FMI National Mathematics Competition — Laureate: Exam-free admission to FMI (2024)</strong><br><br>
 
 <strong>Applied AI / ML Engineer</strong> with <strong>industry experience</strong> delivering production <strong>Computer Vision &amp; Deep Learning</strong> systems. Work includes designing, training, evaluating, and optimizing <strong>PyTorch</strong> models (CNNs, RNNs, object detection, optical flow, image denoising, depth/3D estimation) on real datasets under deployment and resource constraints, with a focus on robustness and measurable performance.<br><br>
 
