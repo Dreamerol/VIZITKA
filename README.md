@@ -365,11 +365,6 @@ width="320" height="220">
 
 
 
-
-
-
-
-
 <div align="center">
 
 <p style="font-size:10px; line-height:1.6; letter-spacing:0.2px;">
