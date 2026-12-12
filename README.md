@@ -348,7 +348,7 @@ width="320" height="220">
 
 
 
-
+<br>
 <br><br>
 
 
@@ -394,10 +394,8 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
+<br>
 <br><br>
-
-
 
 
 
