@@ -160,11 +160,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<div align="center">
-
-
-
-
 
 <h1 align="center">
   ✅ <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/"
