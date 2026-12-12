@@ -530,7 +530,7 @@ width="320" height="220">
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/AI-STUDIO">
+<a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/LINKEDIN-AI-STUDIO.jpg"
     width="100%"
