@@ -361,8 +361,6 @@ width="320" height="220">
 
 
 
-
-
 <h2 align="center">⭐ Explore repositories & star your favorites</h2>
 
 
@@ -384,9 +382,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </p>
 
 </div>
-
-
-
 
 
 
@@ -416,6 +411,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
+
 <div align="center">
 
 <a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER">
@@ -427,7 +423,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 </a>
 
 </div>
-
 
 
 
