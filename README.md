@@ -157,8 +157,150 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+<br> <br> <br>  
 
-<br><br>
+
+
+
+
+
+
+<!-- GITSCORE GLOBAL RECOGNITION -->
+
+
+
+<h1 align="center">
+ 🌍    <a 
+     title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">
+      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧</a>  
+</h1>
+
+
+
+
+
+<h1 align="center">
+      🏆  <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">𝗥𝗔𝗡𝗞𝗘𝗗 #𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 · GitScore Leaderboard</a>
+</h1>
+
+
+
+
+
+</div>
+
+
+
+
+
+<br> <br>
+
+
+
+
+
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/486c1ea6f94163f04f5c2ae5456c34bcc0fd2cf2/Dreamerol-Leaderboard-08-Dec-2026.png"
+    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    width="90%"
+  >
+  
+
+
+
+
+
+
+<br>
+
+
+
+
+
+
+
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/730295ebf0631d0f509b98b661f8d63c7bf15cfc/Dreamerol-08-Dec-2026.png"
+    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    width="90%"
+  >
+
+
+
+
+
+<br>
+<br>
+<br>
+
+
+
+
+
+
+<h1 align="center">
+ 👉     <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
+     title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">𝗩𝗜𝗘𝗪 𝗟𝗜𝗩𝗘 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗣𝗥𝗢𝗙𝗜𝗟𝗘</a>
+</h1>
+
+
+
+
+  
+
+  
+<br>
+
+
+
+
+
+<h1 align="center">
+ ⭐     <a title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</a>
+</h1>
+
+
+
+
+
+
+
+
+
+
+<h2 align="center">
+        <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</a>
+</h2>
+
+
+
+
+
+
+
+<!-- END GITSCORE GLOBAL RECOGNITION -->
+
+
+
+---
+
+
+
+
+
+
+
+<br><br><br>
+
+
+
+
 
 
 
@@ -191,6 +333,10 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
+<br>
+
+
+
 
 
 
@@ -199,11 +345,10 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 <h2>
 <b>Mihaela Koseva (Михаела Косева)</b> • Sofia University (Софийски университет) • SMG (СМГ) • FMI Mathematics Competition Laureate — Exam-free Admission (2024) • AI / Machine Learning Engineer • <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol">GitScore GitHub Leaderboard — Globally #2 (S+, 930/1000, Dec 2026)</a> • <a href="https://www.linkedin.com/feed/update/urn:li:activity:7476645990087774208/">Paysafe Academic Scholarship Recipient (2026)</a><br><br>
 Applied AI Engineer with industry experience in <strong>Computer Vision and Deep Learning</strong>, developing, training, evaluating, and optimizing neural network architectures using <strong>PyTorch</strong>. Hands-on experience with CNNs, RNNs, object detection, optical flow, image denoising, and depth estimation across diverse datasets and embedded AI platforms. Strong foundations in mathematics, algorithms, statistical modeling, and data science.<br><br>
-Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent and reliable systems.
+Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI Engineering, combining mathematical foundations, machine learning algorithms, and software engineering to develop intelligent, reliable and production-oriented systems.
 </h2>
 
 </div>
-
 
 
 
