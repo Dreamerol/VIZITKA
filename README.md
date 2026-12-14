@@ -398,7 +398,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
-
+<img src="https://raw.githubusercontent.com/Dreamerol/VIZITKA/3806010ca17c4660e10f179182f47c4ae34e53df/VIZITKA-MIHAELA%20KOSEVA.jpg" alt="VIZITKA MIHAELA KOSEVA">
 
 
 
