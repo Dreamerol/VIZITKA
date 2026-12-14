@@ -376,18 +376,6 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
-<div align="center">
-
-# <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS" target="_blank">𝟯𝟱+ 𝗦𝗼𝗳𝘁𝘄𝗮𝗿𝗲 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴 • 𝗔𝗜 & 𝗗𝗮𝘁𝗮 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀</a>
-
-</div>
-
-
-
-
-
-
-
 
 
 <br><br><br>
