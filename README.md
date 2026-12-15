@@ -1038,15 +1038,16 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
+
 <!-- GITSCORE GLOBAL RECOGNITION -->
 
 
 
 <h1 align="center">
- 🌍    <a 
-     title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">
-      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧 - 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</a>  
+ 🌍    <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
+     title="Mihaela Koseva (Михаела Косева) — Global GitHub achievement, AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева) — AI Engineer in Sofia (София), Sofia University (Софийски университет)">
+      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧 • 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</a>  
 </h1>
 
 
@@ -1054,14 +1055,10 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 <h1 align="center">
-      🏆  <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">𝗥𝗔𝗡𝗞𝗘𝗗 #𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 · GitScore Leaderboard</a>
+      🏆  <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
+     title="Mihaela Koseva (Михаела Косева) — Ranked #2 globally on GitScore, AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ)"
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia (София), Sofia University (Софийски университет), Software Engineering, AI/ML">𝗥𝗔𝗡𝗞𝗘𝗗 #𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 • 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗟𝗘𝗔𝗗𝗘𝗥𝗕𝗢𝗔𝗥𝗗</a>
 </h1>
-
-
-
-
-</div>
 
 
 
@@ -1077,9 +1074,11 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/486c1ea6f94163f04f5c2ae5456c34bcc0fd2cf2/Dreamerol-Leaderboard-08-Dec-2026.png"
-    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    alt="GitScore Global Leaderboard — Dreamerol (Mihaela Koseva (Михаела Косева)) ranked #2 globally, AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ)"
     width="90%"
+    loading="lazy" decoding="async"
   >
+</div>
   
 
 
@@ -1098,9 +1097,11 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/Dreamerol/ALLSTATS/730295ebf0631d0f509b98b661f8d63c7bf15cfc/Dreamerol-08-Dec-2026.png"
-    alt="GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
+    alt="GitScore Global Leaderboard — Dreamerol (Mihaela Koseva (Михаела Косева)) ranked #2 globally, AI Engineer, Software Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ)"
     width="90%"
+    loading="lazy" decoding="async"
   >
+</div>
 
 
 
@@ -1117,7 +1118,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 <h1 align="center">
  👉     <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
-     title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">𝗩𝗜𝗘𝗪 𝗟𝗜𝗩𝗘 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 - 𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟</a>
+     title="Mihaela Koseva (Михаела Косева) — live GitScore profile, Global GitHub Ranking #2, AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ), Bulgaria">𝗩𝗜𝗘𝗪 𝗟𝗜𝗩𝗘 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗣𝗥𝗢𝗙𝗜𝗟𝗘 • 𝗗𝗥𝗘𝗔𝗠𝗘𝗥𝗢𝗟</a>
 </h1>
 
 
@@ -1133,7 +1134,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 <h1 align="center">
- ⭐     <a title="View Mihaela Koseva's live GitScore profile and Global GitHub Ranking, GitScore Global Leaderboard — Dreamerol ranked #2, Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, SMG (СМГ), Sofia, Bulgaria">Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</a>
+ ⭐     <span title="Mihaela Koseva (Михаела Косева) — live GitScore profile, Global GitHub Ranking #2, AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ), Bulgaria">Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</span>
 </h1>
 
 
@@ -1146,8 +1147,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 <h2 align="center">
-        <a title="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, AI Engineer, Applied Machine Learning, Data Science, Computer Vision Engineer, Sofia, SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia University (Софийски университет), Software Engineering, Sofia">A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</a>
+        <span title="Mihaela Koseva (Михаела Косева) — AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ)">A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</span>
 </h2>
 
 
