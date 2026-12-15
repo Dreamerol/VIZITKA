@@ -544,7 +544,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-<br><br><br>
+<br><br><br><br>
 
 
 
@@ -553,7 +553,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/CARDFOLIO">
+<a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/VIZITKA-PyTorch.jpg"
     width="100%"
@@ -569,9 +569,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University • SMG (СМ�
 
 
 
-
-<br><br><br>
-
+<br><br><br><br>
 
 
 
