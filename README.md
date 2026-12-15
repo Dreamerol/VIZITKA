@@ -194,9 +194,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
-
 <div align="center">
 
 <!-- ================= FEATURED ================= -->
@@ -336,6 +333,10 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 </div>
 
 
+
+
+
+
 <h2 align="center">
   <a href="https://github.com/Dreamerol/AI-STUDIO" target="_blank">
     <strong>𝗗𝗲𝗲𝗽 𝗟𝗲𝗮𝗿𝗻𝗶𝗻𝗴 & 𝗡𝗲𝘂𝗿𝗮𝗹 𝗡𝗲𝘁𝘄𝗼𝗿𝗸𝘀</strong> •
@@ -349,6 +350,8 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
+
+<br>
 
 <br>
 
