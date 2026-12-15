@@ -358,6 +358,17 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
+<h2 align="center">SELECTED TECHNICAL EXPERTISE</h2>
+
+<p align="center">
+  <strong>Deep Learning & Neural Networks</strong> •
+  <strong>Computer Vision & Image Processing</strong> •
+  <strong>Data Science & Statistical Modeling</strong> •
+  <strong>PyTorch & Model Optimization</strong> •
+  <strong>Python, C++, SQL</strong> •
+  <strong>AI Systems & Backend Engineering</strong>
+</p>
+
 
 
 <br><br><br><br>
