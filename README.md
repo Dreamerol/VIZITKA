@@ -7,7 +7,7 @@
 
 <div align="center">
 
-<a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
+<a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA-CV.jpg"
     width="100%"
