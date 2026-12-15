@@ -495,7 +495,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 <div align="center">
 
-<a href="https://github.com/Dreamerol/CARDFOLIO">
+<a href="https://github.com/Dreamerol/AI-STUDIO">
   <img 
     src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/MIHAELA%20KOSEVA%20-%20PyTorch.jpg"
     width="100%"
