@@ -402,7 +402,7 @@ Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LL
  🌍    <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
      title="Mihaela Koseva (Михаела Косева) — Global GitHub achievement, AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ)"
      aria-label="Mihaela Koseva (Михаела Косева) — AI Engineer in Sofia (София), Sofia University (Софийски университет)">
-      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧 · 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</a>  
+      𝗚𝗟𝗢𝗕𝗔𝗟 𝗚𝗜𝗧𝗛𝗨𝗕 𝗔𝗖𝗛𝗜𝗘𝗩𝗘𝗠𝗘𝗡𝗧 • 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</a>  
 </h1>
 
 
@@ -412,7 +412,7 @@ Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LL
 <h1 align="center">
       🏆  <a href="https://gitscore.mateusz-szostak1.workers.dev/?u=Dreamerol"
      title="Mihaela Koseva (Михаела Косева) — Ranked #2 globally on GitScore, AI Engineer, Applied Machine Learning, Data Science, Computer Vision, Sofia (София), Sofia University (Софийски университет), SMG (СМГ)"
-     aria-label="Mihaela Koseva (Михаела Косева), Sofia (София), Sofia University (Софийски университет), Software Engineering, AI/ML">𝗥𝗔𝗡𝗞𝗘𝗗 #𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 · 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗟𝗘𝗔𝗗𝗘𝗥𝗕𝗢𝗔𝗥𝗗</a>
+     aria-label="Mihaela Koseva (Михаела Косева), Sofia (София), Sofia University (Софийски университет), Software Engineering, AI/ML">𝗥𝗔𝗡𝗞𝗘𝗗 #𝟮 𝗚𝗟𝗢𝗕𝗔𝗟𝗟𝗬 • 𝗚𝗜𝗧𝗦𝗖𝗢𝗥𝗘 𝗟𝗘𝗔𝗗𝗘𝗥𝗕𝗢𝗔𝗥𝗗</a>
 </h1>
 
 
