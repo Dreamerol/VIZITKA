@@ -479,7 +479,7 @@ Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LL
 
 
 <h1 align="center">
- ⭐     <span>Score: 930 / 1000 · Grade: S+ · 08 Dec 2026</span>
+ ⭐     <span>Score: 930 / 1000 • Grade: S+ • 08 Dec 2026</span>
 </h1>
 
 
