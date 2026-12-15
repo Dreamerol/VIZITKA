@@ -489,16 +489,6 @@ Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LL
 
 
 
-
-
-
-
-
-
-
-
-
-
 <!-- END GITSCORE GLOBAL RECOGNITION -->
 
 
