@@ -343,7 +343,7 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
     <strong>𝗗𝗮𝘁𝗮 𝗦𝗰𝗶𝗲𝗻𝗰𝗲 & 𝗦𝘁𝗮𝘁𝗶𝘀𝘁𝗶𝗰𝗮𝗹 𝗠𝗼𝗱𝗲𝗹𝗶𝗻𝗴</strong> •
     <strong>𝗣𝘆𝗧𝗼𝗿𝗰𝗵 & 𝗠𝗼𝗱𝗲𝗹 𝗢𝗽𝘁𝗶𝗺𝗶𝘇𝗮𝘁𝗶𝗼𝗻</strong> •
     <strong>𝗣𝘆𝘁𝗵𝗼𝗻, 𝗖++, 𝗦𝗤𝗟</strong> •
-    <strong>𝗔𝗜 𝗦𝘆𝘀𝘁𝗲𝗺𝘀 & 𝗕𝗮𝗰𝗸𝗲𝗻𝗱 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿𝗶𝗻𝗴</strong>
+    <strong>𝗔𝗜 𝗦𝘆𝘀𝘁𝗲𝗺𝘀</strong>
   </a>
 </h2>
 
