@@ -155,7 +155,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br><br>
+<br><br>
 
 
 
@@ -284,6 +284,10 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 <!-- END GITSCORE GLOBAL RECOGNITION -->
+
+
+
+
 
 
 
@@ -448,38 +452,6 @@ width="320" height="220">
 
 
 
-
-
-
-
-<div align="center">
-
-
-# ✅ <a href="https://dreamerol.github.io/APPLIED-AI-ENGINEER">𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥</a>
-
-</div>
-
-
-<div align="center">
-
-  <h1>
-    <a href="https://www.uni-sofia.bg" target="_blank">𝗙𝗠𝗜, 𝗦𝗼𝗳𝗶𝗮 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗶𝘁𝘆 “𝗦𝘁. 𝗞𝗹𝗶𝗺𝗲𝗻𝘁 𝗢𝗵𝗿𝗶𝗱𝘀𝗸𝗶”</a>
-  </h1>
-
-  <h1>∫ Data → Systems</h1>
-
-</div>
-
-
-
-
-
-<br>
-
-
-
-
-
 <div align="center">
 
 <h2>
@@ -489,7 +461,6 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 </h2>
 
 </div>
-
 
 
 
