@@ -130,7 +130,7 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-<br><br><br>
+<br><br>
 
 
 
@@ -265,7 +265,7 @@ width="320" height="220" alt="Mihaela Koseva (Михаела Косева) • S
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -329,7 +329,7 @@ width="320" height="220" alt="Mihaela Koseva (Михаела Косева) • S
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -357,7 +357,7 @@ Focused on Applied AI, Computer Vision, Deep Learning, Large Language Models (LL
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -531,7 +531,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
@@ -557,7 +557,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 
 
-<br><br><br><br>
+<br><br><br>
 
 
 
