@@ -542,7 +542,7 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 </p>
 
 <p style="font-size:10px; opacity:0.7;">
-© 2026 Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • AI Engineer • Original design
+© 2026 Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • Original design
 </p>
 
 <p style="font-size:10px; opacity:0.7;">
