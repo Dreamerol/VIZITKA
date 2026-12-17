@@ -132,14 +132,12 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-
 <h1 align="center">
-  ✅ <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS"
->
-    <b>𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥 ∫ 𝗔𝗜/𝗠𝗟 • 𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔</b>
+  ✅ <a href="https://github.com/Dreamerol/ADDITIONAL-SWE-PROJECTS">
+    <b>𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 • 𝗔𝗜/𝗠𝗟 & 𝗦𝗢𝗙𝗧𝗪𝗔𝗥𝗘 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥</b>
   </a>
 </h1>
+
 
 <div align="center">
 
