@@ -368,8 +368,8 @@ width="320" height="220" alt="Mihaela Koseva (Михаела Косева) • S
 
 
 
----
 
+<br>
 
 
 
@@ -421,7 +421,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 </p>
 
 </div>
-
 
 
 
@@ -536,7 +535,6 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 
 
 <!-- END GITSCORE GLOBAL RECOGNITION -->
-
 
 
 
