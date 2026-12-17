@@ -320,44 +320,9 @@ width="320" height="220" alt="Mihaela Koseva (Михаела Косева) • S
 
 
 
----
-
-
-
-
-<br><br><br><br>
-
-
-
-
-
-
 <br>
 <br>
-
-
-
-
-
-
-
-
-
-
-<div align="center">
-
-<h1>
-⚛️  <a
-  href="https://github.com/Dreamerol/AI-STUDIO"
->𝗠𝗜𝗛𝗔𝗘𝗟𝗔 𝗞𝗢𝗦𝗘𝗩𝗔 ∫ 𝗔𝗣𝗣𝗟𝗜𝗘𝗗 𝗔𝗜/𝗠𝗟 𝗘𝗡𝗚𝗜𝗡𝗘𝗘𝗥</a></h1>
-
-</div>
-
-
-
-
 <br>
-
 
 
 
