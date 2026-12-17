@@ -369,26 +369,6 @@ width="320" height="220" alt="Mihaela Koseva (Михаела Косева) • S
 
 
 
-<br>
-
-
-
-<div align="center">
-
-<a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
-  <img 
-    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/VIZITKA-PyTorch.jpg"
-    width="100%"
-    loading="lazy" decoding="async"
-    alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol"
-  />
-</a>
-
-</div>
-
-
-
-
 
 
 
@@ -549,6 +529,40 @@ Mihaela Koseva (Михаела Косева) • Sofia University (Софийс�
 <h2 align="center">
         <span>A meaningful milestone and a wonderful motivation to keep learning, building, and contributing to the global open-source community. Feeling truly honored and grateful! 💛</span>
 </h2>
+
+
+
+
+
+
+
+<br><br><br>
+
+
+
+
+
+
+<br>
+
+
+
+<div align="center">
+
+<a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
+  <img 
+    src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/VIZITKA-PyTorch.jpg"
+    width="100%"
+    loading="lazy" decoding="async"
+    alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol"
+  />
+</a>
+
+</div>
+
+
+
+
 
 
 
