@@ -496,6 +496,12 @@ Interested in Applied AI, Computer Vision, Deep Learning, Large Language Models 
 
 
 
+<footer class="site-footer">
+  <p>© 2026 Mihaela Koseva (Михаела Косева). Original design.</p>
+  <p>Applied AI Engineer · Software Engineer · Computer Vision</p>
+  <p><a href="https://github.com/Dreamerol" target="_blank" rel="noopener noreferrer">GitHub: Dreamerol</a></p>
+</footer>
+
 
 
 
