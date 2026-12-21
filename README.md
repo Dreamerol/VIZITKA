@@ -1,8 +1,5 @@
 
 
-https://raw.githubusercontent.com/Dreamerol/VIZITKA/0b0feaf4eb7090c5031a2b63625ac7c917abe8bb/Mihaela%20Koseva%20-%20AI%20Engineer-CV.jpg
-
-
 
 
 
