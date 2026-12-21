@@ -1,29 +1,4 @@
 
-https://raw.githubusercontent.com/Dreamerol/VIZITKA/ad36db96b1adc66a6795d94501aa75ff57d5d0a2/Mihaela%20Koseva%20-%20AI%20Engineer-CV-SWE.jpg
-
-
-
-
-
-
-<div align="center">
-
-<a href="https://github.com/Dreamerol/AI-STUDIO">
-  <img 
-    src="https://raw.githubusercontent.com/Dreamerol/VIZITKA/ad36db96b1adc66a6795d94501aa75ff57d5d0a2/Mihaela%20Koseva%20-%20AI%20Engineer-CV-SWE.jpg"
-    width="100%"
-    alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софийски Университет) • SMG (СМГ) • Sofia • AI Engineer • Applied AI • Applied Machine Learning • Software Engineer • LLMs (Large Language Models) • RAG (Retrieval-Augmented Generation) • NLP (Natural Language Processing) • Information Retrieval • Vector Embeddings • Semantic Search • Deep Learning • Neural Networks • Model Optimization • Computer Vision • Image Processing • OpenCV • Object Detection • Data Science • Python • C++ • Java • SQL • PyTorch • TensorFlow • Scikit-learn • Pandas • NumPy • ETL • Data Modeling • Data Systems & APIs • MLOps • Git • GitHub: Dreamerol • github.com/Dreamerol"
-   decoding="async"  fetchpriority="high" />
-</a>
-
-</div>
-
-
-
-
-
-
-
 
 
 
