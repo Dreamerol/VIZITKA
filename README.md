@@ -22,6 +22,8 @@
 <br>
 
 
+<br>
+
 
 
 <div align="center">
@@ -38,6 +40,9 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </a>
 
 </div>
+
+
+
 
 
 
